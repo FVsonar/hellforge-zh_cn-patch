@@ -10,3 +10,7 @@
 将**HellForge安装目录**（就是HellForge所在文件夹）拖入解压后的install.bat，并等待替换完成。
 
 卸载汉化操作类似，则将目录拖入uninstall.bat即可。
+
+## 欲知后事如何？
+
+[HellForge Editor简体中文汉化](https://github.com/Lew1sMason/hellforge-editor-zh_cn-patch)
